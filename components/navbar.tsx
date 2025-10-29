@@ -15,7 +15,7 @@ export function Navbar() {
       try {
         const token = localStorage.getItem("neurocare_token")
         if (token) {
-          const res = await fetch("http://localhost:8080/api/auth/current-user", {
+          const res = await fetch("https://neurocarebackend-production.up.railway.app/api/auth/current-user", {
             headers: { Authorization: `Bearer ${token}` },
           })
           if (res.ok) {

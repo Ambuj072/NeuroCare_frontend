@@ -32,7 +32,7 @@ export function AuthForm({ type }: AuthFormProps) {
   const [success, setSuccess] = useState("")
   const router = useRouter()
 
-  const API_BASE = "http://localhost:8080/api/auth"
+  const API_BASE = "https://neurocarebackend-production.up.railway.app/api/auth"
 
   // Forgot password state
   const [isForgotMode, setIsForgotMode] = useState(false)

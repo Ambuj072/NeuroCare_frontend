@@ -90,7 +90,7 @@ export function ChatbotInterface() {
     inputRef.current?.focus()
   }, [])
 
-  const API_CHAT = "http://localhost:8080/api/chat"
+  const API_CHAT = "https://neurocarebackend-production.up.railway.app/api/chat"
 
   const sendMessage = async (text: string) => {
     if (!text.trim()) return
